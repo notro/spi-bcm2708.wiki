@@ -1,3 +1,5 @@
+**Note:** Mainline [spi-bcm2835](http://lxr.free-electrons.com/source/drivers/spi/spi-bcm2835.c) has DMA support now, so this project is discontinued.
+
 This is a fork of the DMA capable SPI master driver by Martin Sperl.
 
 In addition to adding DMA it also silences this message
